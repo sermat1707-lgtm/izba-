@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme { --color-bg:#161412; --color-card:#211D1A; --color-amber:#D98A3C; --color-pine:#2E5A44; --color-ink:#F1E8DC; --color-line:#3A322B; --font-head:"Yeseva One",Georgia,serif; --font-sans:"Golos Text",system-ui,sans-serif; }
+html { scroll-behavior:smooth; color-scheme:dark; }
+body { background:var(--color-bg); color:var(--color-ink); }
+h1,h2,h3 { font-family:var(--font-head); }
+input,select { width:100%; background:var(--color-bg); border:1px solid var(--color-line); border-radius:8px; padding:10px; }
+.btn { display:inline-block; border-radius:8px; padding:12px 20px; font-weight:600; background:var(--color-amber); color:#161412; cursor:pointer; }
+.alt { background:var(--color-pine); color:var(--color-ink); }
+.card { background:var(--color-card); border:1px solid var(--color-line); border-radius:14px; padding:20px; }
+
+.hero { background:radial-gradient(circle at 80% 55%,#d98a3c55,transparent 42%),repeating-linear-gradient(0deg,#33251a 0,#4a3524 22px,#2a1e15 52px,#0f0c0a 58px); border:1px solid var(--color-line); box-shadow:inset 0 0 120px #000c; }
+.window { display:grid; grid-template-columns:1fr 1fr; gap:10px; width:210px; height:240px; padding:12px; background:#5b3d25; border-radius:110px 110px 8px 8px; box-shadow:0 0 90px 20px #d98a3c55; }
+.window i { background:linear-gradient(#ffd58a,#d9732c); border-radius:4px; }
+.window i:nth-child(1) { border-radius:90px 4px 4px; } .window i:nth-child(2) { border-radius:4px 90px 4px 4px; }
+.price { border-top:1px dashed var(--color-line); margin-top:auto; padding-top:12px; font:1.6rem var(--font-head); color:var(--color-amber); }
+.card { box-shadow:0 14px 30px #0006; }
+.slot { border:1px solid var(--color-pine); background:#2e5a4433; border-radius:8px; padding:8px 2px; cursor:pointer; }
+.slot small { display:block; font-size:11px; opacity:.8; }
+.slot:disabled { opacity:.45; cursor:not-allowed; }
+.slot.taken { border-color:#8c3b2e; background:#8c3b2e55; opacity:1; text-decoration:line-through; }
+.slot[aria-pressed="true"] { background:var(--color-amber); color:#161412; }
